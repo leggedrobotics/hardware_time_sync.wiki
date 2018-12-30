@@ -10,7 +10,7 @@ The goal is to correct the timestamps for all sensors to be with respect to the 
 # General Hardware Setup
 We treat all sensors in the same way: triggering them externally from a microcontroller. Once triggered, the sensor send its measurement along to the PC.
 
-![general_hardware_setup.pdf](blob:null/a5af9ed8-eaf1-4731-8cd0-5aa43c728d10)
+![general_hardware_setup.pdf](https://github.com/leggedrobotics/hardware_time_sync/raw/devel/figures/general_hardware_setup.pdf)
 
 # General Software
 
