@@ -7,6 +7,13 @@ The goal is to correct the timestamps for all sensors to be with respect to the 
 * We assume a sensor measurement can be triggered by an external signal.
 * While the timstamp will be correct, there will be an increase in delay of arrival of a measurement.
 
+# General Hardware Setup
+We treat all sensors in the same way: triggering them externally from a microcontroller.
+
+
+file:///home/raab/Downloads/general_hardware_setup.pdf
+
+
 # Evaluation
 ## Kalibr
 
