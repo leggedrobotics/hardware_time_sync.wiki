@@ -1,5 +1,5 @@
 # Kalibr
-Kalibr is a multi camera and IMU calibration package. It can estimate the clock difference between a camera and IMU.
+[Kalibr](https://github.com/ethz-asl/kalibr) is a multi camera and IMU calibration toolbox. In addition to estimated intrinsic and extrinsic parameters of a camera/IMU system, it can estimate the clock difference between sensors. We can use this estimate to evaluate whether timestamps are correctly synched to the same clock. 
 
 # Rovio
-According to experiments from ASL within **2ms** delay there is no improvement in tracking for Rovio. Within **5ms** general movement is fine for fast motions can cause divergence.
+[Rovio](https://github.com/ethz-asl/rovio) is a visual-inertial odometry package. While IMU and camera messages can arrive at different times, the timestamps must be recorded with respect to the same clock. If the clocks are within a couple miliseconds Rovio can still work however over **10ms** the pose estimate will quickly diverge. According to experiments from ASL within **5ms** general movement is fine but fast motions can still cause divergence. Within **2ms** delay most motions can be tracked and there is no improvement in tracking for Rovio. We can evaluate the synching of sensors by seeing whether Rovio diverges with dynamic motions.
