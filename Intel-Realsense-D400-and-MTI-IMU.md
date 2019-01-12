@@ -9,4 +9,6 @@ Another major difference is an important detail about the D400 series cameras. T
 * Arduino Uno, although any microcontroller could be used as long as it has enough GPIOs.
 
 ## Software
-** 
+*[Realsense SDK](https://github.com/leggedrobotics/librealsense) and [Realsense ROS driver](https://github.com/raabuchanan/realsense/tree/exposure-fix)
+* Xsens SDK and Xsens ROS driver. The versions we used are currently closed source but the only feature needed is to enable SyncIn. This will make the IMU only record a measurement when is receives a trigger.
+* Message correction software. Our package is closed source but you can read about how it works [here](https://github.com/leggedrobotics/hardware_time_sync/wiki/Timing-Synchronization). 
