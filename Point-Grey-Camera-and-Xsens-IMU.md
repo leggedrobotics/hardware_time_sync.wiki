@@ -8,4 +8,6 @@ In this setup a Point Grey camera measurements are synched with an Xsens MTI IMU
 
 ## Software
 Create a catkin workspace with the following packages:
-* Point Grey [ROS driver](git@github.com:raabuchanan/flir_camera_driver.git): this is a fork of the official driver but with options to enable external triggering through the launch file. 
+* Point Grey [ROS driver](https://github.com/raabuchanan/flir_camera_driver): this is a fork of the official driver but with options to enable external triggering through the launch file. You will also need to install the official Spinnaker SDK.
+* Xsens SDK and Xsens ROS driver. The versions we used are currently closed source but the only feature needed is to enable SyncIn. This will make the IMU only record a measurement when is receives a trigger.
+* Message correction software. Our package is closed source but you can read about how it works in the 
