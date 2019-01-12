@@ -4,4 +4,4 @@ This setup differs somewhat from the Point Grey example. One difference is the h
 Another major difference is an important detail about the D400 series cameras. They cannot be externally triggered. Instead, the on board clock can be synchronized with an external pulse wave. The distinction is that if the external pulses are removed, the Realsense snaps back to it's own unsyncronized clock and continues to record images.
 
 ## Hardware
-* Intel Realsense D435, although in theory the D415 would also work. Make sure to use firmware version 5.10.3 as newer versions appear to have different and much more strict electrical requirements for the pulse wave (see [this issue](https://github.com/IntelRealSense/librealsense/issues/2890)).
+* Intel Realsense D435, although in theory the D415 would also work. Make sure to use **firmware v5.10.3** as newer versions appear to have different and much more strict electrical requirements for the pulse wave (see [this issue](https://github.com/IntelRealSense/librealsense/issues/2890)).
