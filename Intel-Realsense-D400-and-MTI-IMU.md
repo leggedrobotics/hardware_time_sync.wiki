@@ -5,3 +5,8 @@ Another major difference is an important detail about the D400 series cameras. T
 
 ## Hardware
 * Intel Realsense D435, although in theory the D415 would also work. Make sure to use **firmware v5.10.3** as newer versions appear to have different and much more strict electrical requirements for the pulse wave (see [this issue](https://github.com/IntelRealSense/librealsense/issues/2890)).
+* Xsens [MTI 100 5th gen](https://www.xsens.com/products/mti-100-series/)
+* Arduino Uno, although any microcontroller could be used as long as it has enough GPIOs.
+
+## Software
+** 
