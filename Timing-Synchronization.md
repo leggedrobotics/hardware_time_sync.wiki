@@ -13,4 +13,9 @@ We treat all sensors in the same way: triggering them externally from a microcon
 ![general_hardware_setup](/figures/general_hardware_setup.pdf)
 # General Software
 
+# Additional Notes
 
+## Nodelets and message passing
+It is generally recommended that all sensor drivers and the timestamp correction node be created as nodelets. This is because nodelets pass messages by reference rather than copying. This greatly speeds up timestamp correction for data such as images.
+
+## Global shutter and rolling shutter cameras
