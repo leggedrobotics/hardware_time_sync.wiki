@@ -6,5 +6,5 @@ The RealSense camera is a special depth camera which comprises the following com
 
 
 ## Relevant Issues
-[Firmware Version](https://github.com/IntelRealSense/librealsense/issues/2890)
+[Firmware Version](https://github.com/IntelRealSense/librealsense/issues/2890)<br>
 [USB 2.1 Detection](https://github.com/IntelRealSense/librealsense/issues/2311)
